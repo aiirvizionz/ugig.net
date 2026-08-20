@@ -274,7 +274,7 @@ export default function WalletPage() {
             if (data.balance_sats !== undefined) {
               setBalance(data.balance_sats);
               refreshTransactions();
-              await alert(`Synced ${data.synced} payment(s), +${data.credited_sats} sats`);
+              await alert(`Wallet balance synchronized: ${data.balance_sats} sats`);
             } else {
               refreshTransactions();
               await alert(data.message || "Already in sync");
